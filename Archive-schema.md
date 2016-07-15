@@ -1,0 +1,3 @@
+GitHub schema continue to evolve. This is a place to document your findings... 
+
+- {insert your findings here}
