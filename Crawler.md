@@ -6,3 +6,7 @@
 - [In progress](https://github.com/igrigorik/gharchive.org/pull/262) tasks.cron is slightly out of sync with production and could be moved to a separate directory.
 - Handle email obfuscation in similar fashion to production (there are differences)
 - Check token handling
+
+# Procfile
+
+The Procfile is used to export to Debian's upstart: http://blog.daviddollar.org/2011/05/06/introducing-foreman.html
